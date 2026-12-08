@@ -2,8 +2,8 @@ param([Parameter(Position = 0)][string]$GameFolder,
       [Parameter(Mandatory = $true)][string]$SourcePak)
 
 $ErrorActionPreference = 'Stop'
-$release = 'UnderTheSand_SIERRA98_v0.8.18_2_P.pak'
-$expectedHash = 'B727EFEEABE5522BE5CC1D11701DC5AE367320FB5CDB5E72944E365DB5C397EB'
+$release = 'UnderTheSand_SIERRA98_v1.0.0_2_P.pak'
+$expectedHash = '35C2CD996353D03C9868F8ECD9D1477015AB5596BFE9166B5C91E6407CD0635A'
 $stockPak = 'UnderTheSandREDUX\Content\Paks\UnderTheSandREDUX-WindowsNoEditor.pak'
 
 function Test-GameFolder([string]$Folder) {
@@ -55,7 +55,7 @@ try {
     $retired = @('^UnderTheSand_SIERRA98_v[\d.]+_2_P(?:\s*\(\d+\))?\.pak$',
                  '^UnderTheSand_SIERRA98_WorldDiscovery_v[\d.]+_4_P\.pak$',
                  '^UnderTheSand_SIERRA99_v[\d.]+_Bodywork_5_P\.pak$',
-                 '^UnderTheSand_BaronsUnderTheTweaksAndFixes_SIERRA_Compat_v[\d.]+_for_v(?!0\.8\.18_)\d+(?:\.\d+)+_3_P\.pak$') -join '|'
+                 '^UnderTheSand_BaronsUnderTheTweaksAndFixes_SIERRA_Compat_v[\d.]+_for_v(?!1\.0\.0_)\d+(?:\.\d+)+_3_P\.pak$') -join '|'
     $stage = Join-Path $pakDir ('.sierra-' + [Guid]::NewGuid().ToString('N') + '.tmp')
     $lockPath = Join-Path $pakDir '.sierra-install.lock'
     $lock = [IO.FileStream]::new($lockPath, [IO.FileMode]::CreateNew, [IO.FileAccess]::ReadWrite,
@@ -109,7 +109,7 @@ try {
         }
     }
 
-    Write-Host "Sierra v0.8.18 is installed in '$pakDir'."
+    Write-Host "Sierra v1.0.0 is installed in '$pakDir'."
     if ($moved.Count) {
         Write-Host "Previous Sierra files were backed up to '$backupDir'."
     }
