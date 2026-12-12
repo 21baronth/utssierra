@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "vehicles": [
+    {
+      "vehicle": "/Game/_CARS/Bear/CAR_Silv",
+      "label": "SIERRA \u201998",
+      "parking_order": 1,
+      "torque": {
+        "setting": "sierra98_launch_torque",
+        "launch": 0.8,
+        "full_mph": 38
+      },
+      "handling": {
+        "setting": "handling_sierra98",
+        "values": {
+          "front": {
+            "SpringStrength": [
+              null,
+              145
+            ],
+            "ShockAbsorption": [
+              null,
+              8.5
+            ],
+            "WheelTravel": [
+              null,
+              11
+            ],
+            "BrakePressure": [
+              null,
+              63
+            ]
+          },
+          "rear": {
+            "SpringStrength": [
+              null,
+              140
+            ],
+            "ShockAbsorption": [
+              null,
+              8.3
+            ],
+            "WheelTravel": [
+              null,
+              12
+            ],
+            "BrakePressure": [
+              null,
+              28
+            ]
+          },
+          "center": [
+            -5,
+            -3
+          ]
+        }
+      }
+    },
+    {
+      "vehicle": "/Game/_CARS/Bear/CAR_Sierra99",
+      "label": "SIERRA \u201999",
+      "parking_order": 2,
+      "torque": {
+        "setting": "sierra99_launch_torque",
+        "launch": 0.76,
+        "full_mph": 42
+      },
+      "handling": {
+        "setting": "handling_sierra99",
+        "values": {
+          "front": {
+            "SpringStrength": [
+              null,
+              149
+            ],
+            "ShockAbsorption": [
+              null,
+              8.5
+            ],
+            "WheelTravel": [
+              null,
+              11
+            ],
+            "BrakePressure": [
+              null,
+              65
+            ]
+          },
+          "rear": {
+            "SpringStrength": [
+              null,
+              148
+            ],
+            "ShockAbsorption": [
+              null,
+              8.6
+            ],
+            "WheelTravel": [
+              null,
+              11
+            ],
+            "BrakePressure": [
+              null,
+              31
+            ]
+          },
+          "center": [
+            -7,
+            -4
+          ]
+        }
+      }
+    }
+  ]
+}

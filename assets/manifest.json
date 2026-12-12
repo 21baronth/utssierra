@@ -3,8 +3,6 @@
   "UnderTheSandREDUX/Content/VehicleSystem/DemoAssets/Vehicle_DemoBase.uexp",
   "UnderTheSandREDUX/Content/_ITEMS/Instruments/Shovels/_ITEM_Shovel_parent.uasset",
   "UnderTheSandREDUX/Content/_ITEMS/Instruments/Shovels/_ITEM_Shovel_parent.uexp",
-  "UnderTheSandREDUX/Content/_CARS/BP_NewCarSpawner.uasset",
-  "UnderTheSandREDUX/Content/_CARS/BP_NewCarSpawner.uexp",
   "UnderTheSandREDUX/Content/_MAPS/CONT_Level.uasset",
   "UnderTheSandREDUX/Content/_MAPS/CONT_Level.uexp",
   "UnderTheSandREDUX/Content/_HERO/BP_Hero.uasset",
@@ -74,5 +72,6 @@
   "UnderTheSandREDUX/Content/_ITEMS/Doors/Farmer/ITEM_Sierra99_Tailgate.uasset",
   "UnderTheSandREDUX/Content/_ITEMS/Doors/Farmer/ITEM_Sierra99_Tailgate.uexp",
   "UnderTheSandREDUX/Content/_ITEMS/Doors/Farmer/SM_SIERRA99_Tailgate.uasset",
-  "UnderTheSandREDUX/Content/_ITEMS/Doors/Farmer/SM_SIERRA99_Tailgate.uexp"
+  "UnderTheSandREDUX/Content/_ITEMS/Doors/Farmer/SM_SIERRA99_Tailgate.uexp",
+  "UnderTheSandREDUX/Content/Mods/Sierra/VehicleIntegration.json"
 ]

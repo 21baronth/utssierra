@@ -1,4 +1,4 @@
-"""Build or install the canonical Sierra '98 and '99 v1.0.0 PAK."""
+"""Build or install the canonical Sierra '98 and '99 v1.0.5 PAK."""
 
 import argparse
 from hashlib import sha256
@@ -13,15 +13,15 @@ from PakKit import make_patch_pak
 
 ROOT = Path(__file__).resolve().parent
 ASSETS = ROOT / "assets"
-VERSION = "1.0.0"
+VERSION = "1.0.5"
 RELEASE = f"UnderTheSand_SIERRA98_v{VERSION}_2_P.pak"
-RELEASE_SHA256 = "35c2cd996353d03c9868f8ecd9d1477015ab5596bfe9166b5c91e6407cd0635a"
+RELEASE_SHA256 = "4d2089554f4ef8e8e8ae129b2040e8afc4f97e85ec5e0ad3e9f5118233519d97"
 
 
 def load_assets():
     names = json.loads((ASSETS / "manifest.json").read_text(encoding="utf-8"))
-    if len(names) != 76 or len(set(names)) != len(names):
-        raise ValueError("The v1.0.0 asset manifest is incomplete or contains duplicate paths.")
+    if len(names) != 75 or len(set(names)) != len(names):
+        raise ValueError("The v1.0.5 asset manifest is incomplete or contains duplicate paths.")
 
     assets = {}
     for name in names:
@@ -36,7 +36,7 @@ def build():
     assets = load_assets()
     pak = make_patch_pak(assets)
     if sha256(pak).hexdigest() != RELEASE_SHA256:
-        raise ValueError("The rebuilt PAK does not match the canonical Sierra v1.0.0 release.")
+        raise ValueError("The rebuilt PAK does not match the canonical Sierra v1.0.5 release.")
     return pak
 
 
