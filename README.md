@@ -8,10 +8,10 @@
 
 | Vehicle | Bodywork | Discovery |
 | --- | --- | --- |
-| **SIERRA '98** | Angular GMT400-style pickup | Managed by UTTAF when its Sierra spawn rules are available |
-| **SIERRA '99** | Restored extended-cab bodywork from the v0.5.22 model | Managed by UTTAF when its Sierra spawn rules are available |
+| **SIERRA '98** | Angular GMT400-style pickup | Managed by [UTTAF] when its Sierra spawn rules are available |
+| **SIERRA '99** | Restored extended-cab bodywork from the v0.5.22 model | Managed by [UTTAF] when its Sierra spawn rules are available |
 
-Each truck has its own vehicle and panel IDs, so both can be owned in the same save. Roadside discovery and any fixed world spawn locations come from UTTAF. The standalone Sierra PAK includes manual test bindings.
+Each truck has its own vehicle and panel IDs, so both can be owned in the same save. Roadside discovery and any fixed world spawn locations come from [UTTAF]. The standalone Sierra PAK includes manual test bindings.
 
 ## Features
 
@@ -19,7 +19,7 @@ Each truck has its own vehicle and panel IDs, so both can be owned in the same s
 - **Cab and bed details.** Both cabins have a working cassette radio and six cassette slots. The bed has rails, cargo collision and a toolbox lid with opening and closing sounds.
 - **Lights and accessories.** Headlights, rear running lights, brakes, reverse lamps and hazard indicators function in game. Fit compatible accessories to the guard, roof light, spoiler, shovel and exterior holder mounts.
 - **Powertrain and towing.** Both trucks use the VRUM550M engine and support the stock trailer coupling. Their steering and suspension are tuned for highway and gravel driving.
-- **Save and Return Home.** Both trucks persist in the same save. The Sierra mod registers the trucks for saving. UTTAF can assign home parking bays when its parking feature is enabled.
+- **Save and Return Home.** Both trucks persist in the same save. The Sierra mod registers the trucks for saving. [UTTAF] can assign home parking bays when its parking feature is enabled.
 
 ## Install on Windows
 
@@ -32,12 +32,12 @@ The installer builds the mod PAK, verifies its checksum, and moves earlier Sierr
 ### Compatibility
 
 - **Game baseline:** Windows, Steam build **24481784** (Update #35).
-- **Baron's Under the Tweaks and Fixes:** Use a UTTAF build compatible with your installed vehicles. If UTTAF supplies a merged player Blueprint, that Blueprint must include the updated Sierra bindings. Use the [Tweaks & Fixes repository](https://github.com/21baronth/uttaf).
+- **Baron's Under the Tweaks and Fixes:** Use a [UTTAF] build compatible with your installed vehicles. If [UTTAF] supplies a merged player Blueprint, that Blueprint must include the updated Sierra bindings.
 - **Other mods:** packages that replace Sierra vehicle classes, the player Blueprint or the Return Home controller may require a merged compatibility patch.
 
 ### Uninstall
 
-Close the game and move `UnderTheSand_SIERRA98_v1.0.5_2_P.pak` out of `UnderTheSandREDUX\Content\Paks`. Keep a backup of any save containing a Sierra if you plan to load that save without the mod. If UTTAF is installed, rebuild it after removing Sierra.
+Close the game and move `UnderTheSand_SIERRA98_v1.0.5_2_P.pak` out of `UnderTheSandREDUX\Content\Paks`. Keep a backup of any save containing a Sierra if you plan to load that save without the mod. If [UTTAF] is installed, rebuild it after removing Sierra.
 
 ## Build from source
 
@@ -46,3 +46,5 @@ Run `py -3 Build_SIERRA.py` from the extracted folder to build the PAK next to t
 ## Credits
 
 Sierra designs and gameplay direction by **21baronth**, with implementation assistance from **OpenAI Codex** and **Universal Modder**. UNDER the SAND and its game assets belong to their respective owners.
+
+[UTTAF]: https://github.com/21baronth/uttaf
