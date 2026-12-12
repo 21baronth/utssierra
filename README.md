@@ -2,7 +2,7 @@
 
 **v1.0.5** adds two full-size pickups to **UNDER the SAND**. Outfit them with game accessories and bring them home between trips.
 
-[Download the installer source ZIP](https://github.com/21baronth/utssierra/archive/refs/heads/main.zip) · [Sierra Inspector](https://sierra-inspector.thanauer.chatgpt.site/) · [Changelog](CHANGELOG.md)
+[Download the installer source ZIP](https://github.com/21baronth/utssierra/archive/refs/heads/main.zip) · [Changelog](CHANGELOG.md)
 
 ## The trucks
 
