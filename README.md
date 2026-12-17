@@ -10,11 +10,27 @@ Read [IndieMax’s Modding Policy](https://steamcommunity.com/sharedfiles/filede
 
 ## Installation
 
-1. Close the game and back up %LOCALAPPDATA%/UnderTheSandREDUX/Saved/SaveGames. Choose one download.
-2. **Installer** · Extract the whole ZIP, run Install.cmd and confirm the game folder. The installer backs up recognized older versions.
-3. **Manual** · Move earlier versions of this mod outside UnderTheSandREDUX/Content/Paks. Copy UnderTheSand_SIERRA98_v1.1.1_2_P.pak there without renaming it.
+> **Compatibility warning** · With UTTAF, add the pickup patch. With Wagon, choose exactly one return file on its page. Missing or conflicting patches can affect pickups, returning home or cat interactions.
 
-The manual PAK is for standalone use. With UTTAF Beta 15 or 15.1, run the SIERRA installer after UTTAF. It selects the matching compatibility PAK. Leave beta15.pak beside Install.ps1 when running the installer.
+Close the game and back up %LOCALAPPDATA%/UnderTheSandREDUX/Saved/SaveGames. Use one method.
+
+- **Windows installer 1.1.0** · Extract each ZIP to its own folder outside the game and run Install.cmd. Install the mods you want in any order. Each installer adds required patches and backs up obsolete ones offline. Never copy the entire Patches folder.
+- **Manual PAK** · Move earlier versions out of UnderTheSandREDUX/Content/Paks. Copy the main PAK and only the matching files below into that folder. Keep their original filenames. [Select your mods to see every required patch](https://21baronth.github.io/utsmods/#patch-finder).
+- **Changing mods** · After manually adding or removing a main PAK, run Repair.cmd from any current installer. This updates patches without installing the parent mod. Backups go to UnderTheSandREDUX/Content/ModHubBackups. Check the console for warnings before starting the game.
+
+## Manual compatibility PAKs
+
+- [SIERRA + UTTAF PAK](https://github.com/21baronth/utssierra/releases/download/v1.1.1/UnderTheSand_Sierra_v1.1.1_UTTAFbeta15_34_P.pak) · Use with SIERRA and UTTAF to keep both pickups compatible with vehicle changes.
+- [Wagon return · SIERRA PAK](https://github.com/21baronth/utssierra/releases/download/v1.1.1/UnderTheSand_Wagon_Return_Sierra104_27_P.pak) · Use with Wagon and SIERRA without UTTAF. The Sierra104 file also fits SIERRA 1.1.1.
+- [All five · Combined PAK](https://github.com/21baronth/utssierra/releases/download/v1.1.1/UnderTheSand_BaronCombined_v36.1_35_P.pak) · Only for all five current mods. Keep SIERRA + UTTAF and Wagon return · UTTAF. Remove both separate Kangaroo patches.
+
+## Combining all five mods
+
+Use UTTAF Beta 15.1, SIERRA 1.1.1, Wagon 0.3.11, Kangaroo 0.5.1 and Road Rituals 0.9.2. Current installers handle the full set automatically. Manual installs require exactly three extra files alongside the five main PAKs.
+
+[SIERRA + UTTAF PAK](https://github.com/21baronth/utssierra/releases/download/v1.1.1/UnderTheSand_Sierra_v1.1.1_UTTAFbeta15_34_P.pak) · [Wagon return · UTTAF PAK](https://github.com/21baronth/utswagon/releases/download/v0.3.11/UnderTheSand_Wagon_Return_UTTAFBeta14or15_27_P.pak) · [All five · Combined PAK](https://github.com/21baronth/utssierra/releases/download/v1.1.1/UnderTheSand_BaronCombined_v36.1_35_P.pak)
+
+Remove Stock, Sierra104 and both separate Kangaroo patches when using the full set. Other versions or mods that override these files may conflict.
 
 ## The trucks
 
@@ -37,25 +53,22 @@ Each truck has its own vehicle and panel IDs, so both can be owned in the same s
 
 Both trucks check the lid’s path before closing. If cargo sticks out or blocks the swing, the lid stays open. Move the item and interact again. The check runs when you click, so keep the path clear during the animation.
 
-## Combining all five mods
-
-Only for UTTAF Beta 15.1, SIERRA 1.1.1 with its UTTAF compatibility file, Road Rituals 0.9.2, Wagon 0.3.11 with the UTTAFBeta14or15 return file, and Kangaroo 0.5.1 together. After installing those five, place the [combined compatibility PAK](https://github.com/21baronth/uttaf/releases/download/v2.0.0-beta15.1/UnderTheSand_BaronCombined_v36.1_35_P.pak) in Paks. It combines changes to the cat interactions and vehicle return logic. Remove the combined PAK before changing this set. Other combinations can conflict.
-
 ## Testing and rollback
 
-An isolated game session loaded and wrote a test save with this mod. The complete five-mod setup loaded and saved three test profiles across restarts. These checks do not cover every interaction, full road trips or all combinations.
+Installer 1.1.0 handles patch selection in all 120 installation orders. Repair was checked with all 32 selections. The five main mods are unchanged. The same eight mod and patch files completed an 18.06 km automated drive with a loaded camper, a tunnel crossing, return home and two reloads. Individual combinations have less gameplay coverage.
 
 To roll back, close the game, move the new files out of Paks and restore the previous mods and matching save together. Avoid loading your only save without its required mods.
 
 ## SHA-256 checksums
 
-- UnderTheSand_SIERRA98_v1.1.1_2_P.pak  
-  270092d9a0146e8024cd58b1cdd0ed776719cc7cda7398c1fbe665df2d274368
-- utssierra_v1.1.1_Installer.zip  
-  b5496ce5b8826e41d72144811c52f0f988dc3275ed168f653761394d9dceabfd
+- `UnderTheSand_SIERRA98_v1.1.1_2_P.pak` · `270092d9a0146e8024cd58b1cdd0ed776719cc7cda7398c1fbe665df2d274368`
+- `utssierra_v1.1.1_Installer.zip` · `f5d9108e74486450ec85f0ebc02c9c71132f8a0fccc2fe6dbe5070bf328e96cc`
+- `UnderTheSand_Sierra_v1.1.1_UTTAFbeta15_34_P.pak` · `b059f56fe335be61362e02a0c375a6058f286cdcbd3efbdb982f9317ea7f3b86`
+- `UnderTheSand_Wagon_Return_Sierra104_27_P.pak` · `d74a0d079355c3556b4fca00beb1ba93ab8179615938512456ab328b6fa26d00`
+- `UnderTheSand_BaronCombined_v36.1_35_P.pak` · `54f835fab410074c3ef94a1732c20602977e775be56d788b42dd425c7da35ee8`
 
 ## Credits
 
 Original 3D model · [Chevy Silverado 1500 1998 Offroader](https://sketchfab.com/3d-models/chevy-silverado-1500-1998-offroader-a860d3dda964454f8fc3c692bfd8cf08) by [David_Holiday](https://sketchfab.com/David_Holiday) on Sketchfab. Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Baron adapted the mesh for SIERRA, adjusting the bodywork, separating moving parts and fitting them to the game’s vehicle system. No endorsement by the original creator is implied.
 
-UNDER the SAND belongs to IndieMax. Mod design by Baron, with implementation and testing assistance from OpenAI Codex. Third-party model and texture rights remain with their owners.
+UNDER the SAND belongs to IndieMax. Mod design by Baron, with implementation and testing assistance from OpenAI Codex (GPT-6). Third-party model and texture rights remain with their owners.
