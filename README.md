@@ -10,13 +10,13 @@ Read [IndieMax’s Modding Policy](https://steamcommunity.com/sharedfiles/filede
 
 ## Installation
 
-**In-game mod list** · Installer 1.1.1 includes the shared main menu PAK. If you already have the mods, close the game and run Repair.cmd from any current ZIP. For manual installs, copy one [menu PAK](https://21baronth.github.io/utsmods/downloads/UnderTheSand_BaronInstalledMods_40_P.pak) to `UnderTheSandREDUX/Content/Paks`. Keep the original filenames for version labels. Remove the menu PAK with the last mod.
+**In-game mod list and patch warnings** · Installer 1.1.2 includes the shared menu PAK. An amber **PATCH WARNING** lists missing, conflicting or duplicate patches for the five supported mods. Close the game, extract a current individual mod ZIP and run Repair.cmd. Reopen the game to check the warning has cleared. For manual installs, replace the [menu PAK](https://21baronth.github.io/utsmods/downloads/UnderTheSand_BaronInstalledMods_40_P.pak) in `UnderTheSandREDUX/Content/Paks`. Keep the original filenames for version labels. Remove the menu PAK with the last mod.
 
 > **Compatibility warning** · With UTTAF, add the pickup patch. With Wagon, choose exactly one return file on its page. Missing or conflicting patches can affect pickups, returning home or cat interactions.
 
 Close the game and back up %LOCALAPPDATA%/UnderTheSandREDUX/Saved/SaveGames. Use one method.
 
-- **Windows installer 1.1.1** · Extract each ZIP to its own folder outside the game and run Install.cmd. Install the mods you want in any order. Each installer adds required patches and backs up obsolete ones offline. Never copy the entire Patches folder.
+- **Windows installer 1.1.2** · Extract each ZIP to its own folder outside the game and run Install.cmd. Install the mods you want in any order. Each installer adds required patches and backs up obsolete ones offline. Never copy the entire Patches folder.
 - **Manual PAK** · Move earlier versions out of UnderTheSandREDUX/Content/Paks. Copy the main PAK and only the matching files below into that folder. Keep their original filenames. [Select your mods to see every required patch](https://21baronth.github.io/utsmods/#patch-finder).
 - **Changing mods** · After manually adding or removing a main PAK, run Repair.cmd from any current installer. This updates patches without installing the parent mod. Backups go to UnderTheSandREDUX/Content/ModHubBackups. Check the console for warnings before starting the game.
 
@@ -57,14 +57,14 @@ Both trucks check the lid’s path before closing. If cargo sticks out or blocks
 
 ## Testing and rollback
 
-Installer 1.1.1 handles patch selection in all 120 installation orders. Repair was checked with all 32 selections. The five main mods are unchanged. The menu was checked in-game with all five mods, partial installs and an empty setup. Before this menu update, the five mods and three compatibility patches completed an 18.06 km automated drive with a loaded camper, a tunnel crossing, return home and two reloads. Individual combinations have less gameplay coverage.
+Installer 1.1.2 handles patch selection in all 120 installation orders. Repair was checked with all 32 selections. The five main mods are unchanged. The compiled warnings passed all 4,096 combinations of the five mods and seven patches. In-game checks covered missing, conflicting, duplicate and correctly installed patches. Before this menu update, the five mods and three compatibility patches completed an 18.06 km automated drive with a loaded camper, a tunnel crossing, return home and two reloads. Individual combinations have less gameplay coverage.
 
 To roll back, close the game, move the new files out of Paks and restore the previous mods and matching save together. Avoid loading your only save without its required mods.
 
 ## SHA-256 checksums
 
 - `UnderTheSand_SIERRA98_v1.1.1_2_P.pak` · `270092d9a0146e8024cd58b1cdd0ed776719cc7cda7398c1fbe665df2d274368`
-- `utssierra_v1.1.1_Installer.zip` · `34a56149e44a2558e0f77eb94d2c82546c931278c1f2bc3b77a47bb8ce236109`
+- `utssierra_v1.1.1_Installer.zip` · `4108e17d656dd4dd51e695e005c6c6a07d95d67fa0e6623715b244e0b58f2964`
 - `UnderTheSand_Sierra_v1.1.1_UTTAFbeta15_34_P.pak` · `b059f56fe335be61362e02a0c375a6058f286cdcbd3efbdb982f9317ea7f3b86`
 - `UnderTheSand_Wagon_Return_Sierra104_27_P.pak` · `d74a0d079355c3556b4fca00beb1ba93ab8179615938512456ab328b6fa26d00`
 - `UnderTheSand_BaronCombined_v36.1_35_P.pak` · `54f835fab410074c3ef94a1732c20602977e775be56d788b42dd425c7da35ee8`
