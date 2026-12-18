@@ -1,4 +1,4 @@
-# SIERRA ’98 and ’99 · v1.1.1
+# Sierra · v1.1.1
 
 Unofficial community mod by 21baronth for **UNDER the SAND · Update 36 · Steam Windows build 27473603**.
 
@@ -20,15 +20,15 @@ Close the game and back up %LOCALAPPDATA%/UnderTheSandREDUX/Saved/SaveGames. Use
 
 ## Manual compatibility PAKs
 
-- [SIERRA + UTTAF PAK](https://github.com/21baronth/utssierra/releases/download/v1.1.1/UnderTheSand_Sierra_v1.1.1_UTTAFbeta15_34_P.pak) · Use with SIERRA and UTTAF to keep both pickups compatible with vehicle changes.
-- [Wagon return · SIERRA PAK](https://github.com/21baronth/utssierra/releases/download/v1.1.1/UnderTheSand_Wagon_Return_Sierra104_27_P.pak) · Use with Wagon and SIERRA without UTTAF. The Sierra104 file also fits SIERRA 1.1.1.
-- [All five · Combined PAK](https://github.com/21baronth/utssierra/releases/download/v1.1.1/UnderTheSand_BaronCombined_v36.1_35_P.pak) · Only for all five current mods. Keep SIERRA + UTTAF and Wagon return · UTTAF. Remove both separate Kangaroo patches.
+- [Sierra + UTTAF PAK](https://github.com/21baronth/utssierra/releases/download/v1.1.1/UnderTheSand_Sierra_v1.1.1_UTTAFbeta15_34_P.pak) · Use with Sierra and UTTAF to keep both pickups compatible with vehicle changes.
+- [Wagon return · Sierra PAK](https://github.com/21baronth/utssierra/releases/download/v1.1.1/UnderTheSand_Wagon_Return_Sierra104_27_P.pak) · Use with Wagon and Sierra without UTTAF. The Sierra104 file also fits Sierra 1.1.1.
+- [All five · Combined PAK](https://github.com/21baronth/utssierra/releases/download/v1.1.1/UnderTheSand_BaronCombined_v36.1_35_P.pak) · Only for all five current mods. Keep Sierra + UTTAF and Wagon return · UTTAF. Remove both separate Kangaroo patches.
 
 ## Combining all five mods
 
-Use UTTAF Beta 15.1, SIERRA 1.1.1, Wagon 0.3.11, Kangaroo 0.5.1 and Road Rituals 0.9.2. Current installers handle the full set automatically. Manual installs require exactly three extra files alongside the five main PAKs.
+Use UTTAF Beta 15.1, Sierra 1.1.1, Wagon 0.3.11, Kangaroo 0.5.1 and Road Rituals 0.9.2. Current installers handle the full set automatically. Manual installs require exactly three extra files alongside the five main PAKs.
 
-[SIERRA + UTTAF PAK](https://github.com/21baronth/utssierra/releases/download/v1.1.1/UnderTheSand_Sierra_v1.1.1_UTTAFbeta15_34_P.pak) · [Wagon return · UTTAF PAK](https://github.com/21baronth/utswagon/releases/download/v0.3.11/UnderTheSand_Wagon_Return_UTTAFBeta14or15_27_P.pak) · [All five · Combined PAK](https://github.com/21baronth/utssierra/releases/download/v1.1.1/UnderTheSand_BaronCombined_v36.1_35_P.pak)
+[Sierra + UTTAF PAK](https://github.com/21baronth/utssierra/releases/download/v1.1.1/UnderTheSand_Sierra_v1.1.1_UTTAFbeta15_34_P.pak) · [Wagon return · UTTAF PAK](https://github.com/21baronth/utswagon/releases/download/v0.3.11/UnderTheSand_Wagon_Return_UTTAFBeta14or15_27_P.pak) · [All five · Combined PAK](https://github.com/21baronth/utssierra/releases/download/v1.1.1/UnderTheSand_BaronCombined_v36.1_35_P.pak)
 
 Remove Stock, Sierra104 and both separate Kangaroo patches when using the full set. Other versions or mods that override these files may conflict.
 
@@ -36,8 +36,8 @@ Remove Stock, Sierra104 and both separate Kangaroo patches when using the full s
 
 | Vehicle | Bodywork | Discovery |
 | --- | --- | --- |
-| **SIERRA '98** | Angular GMT400-style pickup | Managed by [UTTAF](https://21baronth.github.io/utsmods/tweaks-and-fixes.html) when its Sierra spawn rules are available |
-| **SIERRA '99** | Restored extended-cab bodywork from the v0.5.22 model | Managed by [UTTAF](https://21baronth.github.io/utsmods/tweaks-and-fixes.html) when its Sierra spawn rules are available |
+| **Sierra '98** | Angular GMT400-style pickup | Managed by [UTTAF](https://21baronth.github.io/utsmods/tweaks-and-fixes.html) when its Sierra spawn rules are available |
+| **Sierra '99** | Restored extended-cab bodywork from the v0.5.22 model | Managed by [UTTAF](https://21baronth.github.io/utsmods/tweaks-and-fixes.html) when its Sierra spawn rules are available |
 
 Each truck has its own vehicle and panel IDs, so both can be owned in the same save. Roadside discovery and any fixed world spawn locations come from [UTTAF](https://21baronth.github.io/utsmods/tweaks-and-fixes.html). The standalone Sierra PAK includes manual test bindings.
 
@@ -69,6 +69,6 @@ To roll back, close the game, move the new files out of Paks and restore the pre
 
 ## Credits
 
-Original 3D model · [Chevy Silverado 1500 1998 Offroader](https://sketchfab.com/3d-models/chevy-silverado-1500-1998-offroader-a860d3dda964454f8fc3c692bfd8cf08) by [David_Holiday](https://sketchfab.com/David_Holiday) on Sketchfab. Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Baron adapted the mesh for SIERRA, adjusting the bodywork, separating moving parts and fitting them to the game’s vehicle system. No endorsement by the original creator is implied.
+Original 3D model · [Chevy Silverado 1500 1998 Offroader](https://sketchfab.com/3d-models/chevy-silverado-1500-1998-offroader-a860d3dda964454f8fc3c692bfd8cf08) by [David_Holiday](https://sketchfab.com/David_Holiday) on Sketchfab. Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Baron adapted the mesh for Sierra, adjusting the bodywork, separating moving parts and fitting them to the game’s vehicle system. No endorsement by the original creator is implied.
 
 UNDER the SAND belongs to IndieMax. Mod design by Baron, with implementation and testing assistance from OpenAI Codex (GPT-6). Third-party model and texture rights remain with their owners.
